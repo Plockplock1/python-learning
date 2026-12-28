@@ -8,4 +8,5 @@
 - [Основы Python: цикл for — итоговые задачи](07-loops/for_loop.ipynb)
 - [Основы Python: частые сценарии цикла for — итоговые задачи](07-loops/loop_patterns.ipynb)
 - [Основы Python: цикл while — итоговые задачи](07-loops/while_loop.ipynb)
+- [Основы Python: обработка цифр числа — итоговые задачи](07-loops/digits_processing.ipynb)
 
