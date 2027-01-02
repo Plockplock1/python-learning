@@ -10,4 +10,5 @@
 - [Основы Python: цикл while — итоговые задачи](07-loops/while_loop.ipynb)
 - [Основы Python: обработка цифр числа — итоговые задачи](07-loops/digits_processing.ipynb)
 - [Основы Python: break, continue и else — итоговые задачи](07-loops/break_continue_else.ipynb)
+- [Основы Python: ревью кода — поиск ошибок](07-loops/code_review.ipynb)
 
